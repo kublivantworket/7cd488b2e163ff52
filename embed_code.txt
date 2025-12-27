@@ -1,0 +1,8 @@
+Video URL:
+https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/7cd488b2e163ff52/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/7cd488b2e163ff52/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/3ym5nSWR/Toonworld4all-Spongebob-Squarepants-S10-E04-Sponge-Bobs-Place-Plankton-Ge-1080p-HEVC-10bit-HS-WEB-DL.jpg
